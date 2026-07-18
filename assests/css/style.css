@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef2ff,#dbeafe,#f8fafc);
+    min-height:100vh;
+}
+
+.card{
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.card-body{
+    padding:30px;
+}
+#addtodo,
+#updatetodo{
+    height:46px;
+    border:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+
+#addtodo:hover,
+#updatetodo:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.18);
+}
+
+
+.table{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.table thead{
+    background:linear-gradient(45deg,#4338ca,#2563eb);
+    color:#fff;
+}
+
+.table thead th{
+    border:none;
+    padding:16px;
+    text-align:center;
+    font-size:15px;
+}
+
+.table tbody td{
+    text-align:center;
+    vertical-align:middle;
+    padding:15px;
+    transition:.3s;
+}
+
+.table tbody tr{
+    transition:.3s;
+}
+
+.table tbody tr:hover{
+    background:#eef4ff;
+}
+
+
+.fa-file-pen,
+.fa-trash-can{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.fa-file-pen:hover{
+    color:#0ea5e9!important;
+    transform:scale(1.2);
+}
+
+.fa-trash-can:hover{
+    color:#dc2626!important;
+    transform:scale(1.2);
+}
+
+
+.highlight{
+    animation:flashRow 1s ease-in-out 4;
+}
+
+@keyframes flashRow{
+
+    0%{
+        background:#ffffff;
+    }
+
+    50%{
+        background:#28935c;
+    }
+
+    100%{
+        background:#ffffff;
+    }
+}
+
+
+
+.spinner{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,.6);
+}
+
+.spinner-border{
+    width:4rem;
+    height:4rem;
+}
+
+
+@media(max-width:992px){
+
+    .table{
+        font-size:14px;
+    }
+
+    .fa-file-pen,
+    .fa-trash-can{
+        font-size:20px!important;
+    }
+}
+
+@media(max-width:768px){
+
+    .container-fluid{
+        margin-top:20px!important;
+    }
+
+    .card-body{
+        padding:20px;
+    }
+
+    .table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    #addtodo,
+    #updatetodo{
+        height:42px;
+    }
+}
